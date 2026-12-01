@@ -6,6 +6,13 @@ Video: https://video.fosdem.org/2019/UD2.218A/yunohost.webm (mp4 also available)
 
 Slides (official FOSDEM upload, HTML): https://archive.fosdem.org/2019/schedule/event/yunohost/attachments/slides/3105/export/events/attachments/yunohost/slides/3105/yunohost_slides.html
 
+## Paper
+
+Official paper submitted with the talk: **"General presentation of the YunoHost and Internet
+Cube projects"** (Feb 1st, 2019), in English — [`yunohost_paper.pdf`](yunohost_paper.pdf), with a
+markdown mirror [`yunohost_paper.md`](yunohost_paper.md) (text via `pdftotext -layout`, page-number
+artifacts removed; [original](https://archive.fosdem.org/2019/schedule/event/yunohost/attachments/paper/3108/export/events/attachments/yunohost/paper/3108/general_presentation.pdf)).
+
 ## Transcript
 
 The talk was delivered **in English**. Machine-generated **English** transcript
