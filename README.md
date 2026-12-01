@@ -6,6 +6,14 @@ Video: https://video.fosdem.org/2019/UD2.218A/yunohost.webm (mp4 also available)
 
 Slides (official FOSDEM upload, HTML): https://archive.fosdem.org/2019/schedule/event/yunohost/attachments/slides/3105/export/events/attachments/yunohost/slides/3105/yunohost_slides.html
 
+## Slides
+
+Per-slide PNGs in `slides/` (39 slides, rendered from the official HTML deck at 1280×720)
+with a scrollable [`SLIDES.md`](SLIDES.md). Extraction procedure in [`extract.py`](extract.py);
+raw remark source (images stripped) in [`slides_source.md`](slides_source.md).
+Official deck: [FOSDEM archive HTML](https://archive.fosdem.org/2019/schedule/event/yunohost/attachments/slides/3105/export/events/attachments/yunohost/slides/3105/yunohost_slides.html).
+Slides 11/21/22 embed demo videos (framasoft/apps/sso mp4) that FOSDEM never published — those PNGs show the title only.
+
 ## Paper
 
 Official paper submitted with the talk: **"General presentation of the YunoHost and Internet
